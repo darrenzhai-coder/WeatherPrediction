@@ -1,0 +1,2 @@
+timestamp,predicted_temp_c,persistence_temp_c,predicted_humidity_pct,persistence_humidity_pct,window_days,sample_hours,model,history_through
+2026-01-15 00:00:00,13.117243,13.366667,52.753319,45.333332,7,"8,14,20",Flatten-Linear-ReLU-Linear,2026-01-14 23:59:59

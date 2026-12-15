@@ -1,0 +1,6 @@
+窗口 7 天: {'window': 7, 'train_samples': 2417, 'validation_samples': 75, 'best_epoch': 256, 'validation_temp_mae': 1.590638279914856, 'validation_persistence_temp_mae': 1.832444667816162, 'validation_humidity_mae': 9.586585998535156, 'validation_persistence_humidity_mae': 9.951111793518066}
+窗口 14 天: {'window': 14, 'train_samples': 2347, 'validation_samples': 75, 'best_epoch': 12, 'validation_temp_mae': 2.219881296157837, 'validation_persistence_temp_mae': 1.832444667816162, 'validation_humidity_mae': 11.224946022033691, 'validation_persistence_humidity_mae': 9.951111793518066}
+选定窗口: 7 天；目标日预测已保存: results\reproduce\forecast.csv
+          timestamp  predicted_temp_c  persistence_temp_c  predicted_humidity_pct  persistence_humidity_pct  window_days sample_hours                      model     history_through
+2026-01-15 00:00:00         13.117243           13.366667               52.753319                 45.333332            7      8,14,20 Flatten-Linear-ReLU-Linear 2026-01-14 23:59:59
+预测已落盘；此后才允许转换并读取 rp5-target.csv.gz。

@@ -1,0 +1,14 @@
+{
+  "label": "target",
+  "station": "杭州机场（萧山）",
+  "wmo_id": "58457",
+  "timezone": "UTC+8（杭州本地时间）",
+  "requested_start": "15.01.2026",
+  "requested_end": "15.01.2026",
+  "source_page": "https://rp5.ru/Weather_archive_in_Hangzhou_(airport)",
+  "download_url": "https://a2.rp5.ru/download/files.synop/58/58457.15.01.2026.15.01.2026.1.0.0.en.utf8.00000000.csv.gz",
+  "file_name": "rp5-target.csv.gz",
+  "sha256": "93251eab8c09a9a395af7c9653ff32a5c2deb8cd6999b77792b005cd1f254cf1",
+  "data_rows": null,
+  "downloaded_at_utc": "2026-12-15T10:52:51.848297+00:00"
+}

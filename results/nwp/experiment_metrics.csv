@@ -1,0 +1,6 @@
+model,validation_temp_mae
+ecmwf_raw,1.260889
+ecmwf_train_bias,1.183447
+ecmwf_residual_mlp,0.802840
+original_history_mlp,1.590638
+persistence,1.832444

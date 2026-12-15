@@ -1,0 +1,4 @@
+model,validation_humidity_mae
+ecmwf_raw,6.471111
+ecmwf_train_bias,6.198553
+original_history_mlp,9.586585

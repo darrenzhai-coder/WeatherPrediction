@@ -1,0 +1,2 @@
+timestamp,predicted_temp_c,actual_temp_c,model_abs_error_c,persistence_temp_c,persistence_abs_error_c,predicted_humidity_pct,actual_humidity_pct,model_abs_error_humidity_pct,persistence_abs_error_humidity_pct
+2026-01-15 00:00:00,15.281372,14.533333,0.748039,13.366667,1.166666,47.036640,45.333333,1.703307,0.000000

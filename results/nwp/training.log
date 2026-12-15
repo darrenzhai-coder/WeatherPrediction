@@ -1,0 +1,11 @@
+               model  validation_temp_mae
+           ecmwf_raw             1.260889
+    ecmwf_train_bias             1.183447
+  ecmwf_residual_mlp             0.802840
+original_history_mlp             1.590638
+         persistence             1.832444
+湿度验证: {'ecmwf_raw': 6.47111111111111, 'ecmwf_train_bias': 6.198553318419089, 'original_history_mlp': 9.586585044444446}
+气温选择: ecmwf_residual_mlp；湿度选择: ecmwf_train_bias
+          timestamp  predicted_temp_c  persistence_temp_c  predicted_humidity_pct  persistence_humidity_pct  nwp_temp_c  nwp_humidity_pct sample_hours              model   humidity_model     history_through
+2026-01-15 00:00:00         15.281372           13.366667                47.03664                 45.333333        13.8         48.333333      8,14,20 ecmwf_residual_mlp ecmwf_train_bias 2026-01-14 23:59:59
+改进预测已保存: D:\Desktop\AIWorkArea\12.15\results\nwp\forecast.csv；尚未在本流程读取目标日实测

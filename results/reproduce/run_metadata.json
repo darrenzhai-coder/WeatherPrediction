@@ -1,0 +1,20 @@
+{
+  "station": "58457",
+  "timezone": "UTC+8",
+  "sample_hours": [
+    8,
+    14,
+    20
+  ],
+  "daily_rule": "三个固定本地时刻分别求气温/湿度算术平均；缺任一时刻或数值则整日跳过",
+  "train_labels": "label_date < 2025-11-01",
+  "validation_labels": "2025-11-01..2026-01-14",
+  "selected_window": 7,
+  "hidden": 16,
+  "seed": 42,
+  "eligible_days": 2562,
+  "skipped_days": 9,
+  "final_refit": "选定窗口后，用截至 2026-01-14 的全部标签及选定最佳轮数重训；未读取目标日",
+  "torch_version": "2.15.0+cpu",
+  "forecast_created_at_utc": "2026-12-15T11:11:13.084187+00:00"
+}

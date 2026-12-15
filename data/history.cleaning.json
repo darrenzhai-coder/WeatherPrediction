@@ -1,0 +1,9 @@
+{
+  "source_rows": 20530,
+  "written_rows": 20530,
+  "duplicates_removed": 0,
+  "missing_temp": 3,
+  "missing_humidity": 3,
+  "first_timestamp": "2019-01-01 02:00:00",
+  "last_timestamp": "2026-01-14 23:00:00"
+}

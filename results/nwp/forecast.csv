@@ -1,0 +1,2 @@
+timestamp,predicted_temp_c,persistence_temp_c,predicted_humidity_pct,persistence_humidity_pct,nwp_temp_c,nwp_humidity_pct,sample_hours,model,humidity_model,history_through
+2026-01-15 00:00:00,15.281372,13.366667,47.036640,45.333333,13.800000,48.333333,"8,14,20",ecmwf_residual_mlp,ecmwf_train_bias,2026-01-14 23:59:59

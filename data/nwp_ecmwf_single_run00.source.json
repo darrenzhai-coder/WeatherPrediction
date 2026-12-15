@@ -1,0 +1,25 @@
+{
+  "source": "Open-Meteo Single Runs API",
+  "documentation": "https://open-meteo.com/en/docs/single-runs-api",
+  "model": "ECMWF IFS HRES 9 km (ecmwf_ifs)",
+  "run_utc": "每日 00 UTC（杭州 08:00）；通常 04–06 UTC 后可获取",
+  "target_leads_hours": [
+    24,
+    30,
+    36
+  ],
+  "valid_local_hours": [
+    8,
+    14,
+    20
+  ],
+  "requested_target_start": "2025-01-01",
+  "requested_target_end": "2026-01-15",
+  "complete_runs": 380,
+  "failed_runs": 0,
+  "grid_latitude": 30.263618,
+  "grid_longitude": 120.45667,
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "downloaded_at_utc": "2026-12-15T11:45:27.203558+00:00",
+  "csv_sha256": "07a7050847f1d0125c34a511de31b35f3c1141c1404f3dce1bbd3ba73b3c5f99"
+}

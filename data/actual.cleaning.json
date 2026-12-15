@@ -1,0 +1,9 @@
+{
+  "source_rows": 8,
+  "written_rows": 8,
+  "duplicates_removed": 0,
+  "missing_temp": 0,
+  "missing_humidity": 0,
+  "first_timestamp": "2026-01-15 02:00:00",
+  "last_timestamp": "2026-01-15 23:00:00"
+}

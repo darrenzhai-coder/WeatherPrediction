@@ -1,0 +1,3 @@
+window,train_samples,validation_samples,best_epoch,validation_temp_mae,validation_persistence_temp_mae,validation_humidity_mae,validation_persistence_humidity_mae
+7,2417,75,256,1.590638,1.832445,9.586586,9.951112
+14,2347,75,12,2.219881,1.832445,11.224946,9.951112

@@ -1,0 +1,12 @@
+.venv/
+.arts/
+.security/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+data/nwp_smoke*
+output/*_草稿.docx
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "forecast_created_at_utc": "2026-12-15T11:54:51.114904+00:00",
+  "selected_temp_model": "ecmwf_residual_mlp",
+  "selected_humidity_model": "ecmwf_train_bias",
+  "residual_mlp_best_epoch": 144,
+  "train_samples": 298,
+  "validation_samples": 75,
+  "nwp_run": "ECMWF IFS HRES 00 UTC; target leads 24/30/36 hours",
+  "selection_rule": "仅按 2025-11-01..2026-01-14 验证 MAE；未读取 data/actual.csv",
+  "original_blind_note": "原 RP5-only 盲测保持不变；本实验为目标日已揭示后的外部预报改进回测",
+  "torch_version": "2.15.0+cpu"
+}
